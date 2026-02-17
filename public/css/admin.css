@@ -1,0 +1,32 @@
+body {
+    font-size: 0.9rem;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+main {
+    padding-top: 1rem;
+}
+
+.table-responsive {
+    margin-top: 1rem;
+}
+
+.btn-group .btn {
+    margin-right: 0;
+}
+
+.alert {
+    border-radius: 0.25rem;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+.card {
+    margin-bottom: 1rem;
+}
